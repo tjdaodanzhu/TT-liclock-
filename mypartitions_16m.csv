@@ -1,0 +1,9 @@
+# 16MB flash layout for ESP32-WROOM-32D-N16
+#   factory : offset 0x10000, size 4MB-64KB  (firmware, was 2MB)
+#   spiffs  : offset 0x400000, size 12MB     (LittleFS, was 2MB)
+# NOTE: changing the partition table erases LittleFS on first flash.
+# Name,   Type, SubType,  Offset,   Size,     Flags
+nvs,      data, nvs,      0x9000,    0x5000
+otadata,  data, ota,      0xe000,    0x2000
+factory,  app,  factory,  0x10000,   0x3f0000
+spiffs,   data, spiffs,   0x400000,  0xc00000
