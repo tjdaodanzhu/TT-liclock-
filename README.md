@@ -5,6 +5,11 @@
 > 重新打了板（HW3.0，EC11 旋钮版），大幅扩展了屏型兼容矩阵（2.13/2.9/4.2 寸，黑白/三色），
 > 新增课表、PC 状态监视、B站粉丝、月历专用固件等能力，并做了大量驱动层调优。
 
+<img width="1702" height="1276" alt="微信图片_20261116133838_352_82" src="https://github.com/user-attachments/assets/afeadd6f-6d2f-4307-9f38-8497d27ca4c5" />
+<img width="1702" height="1276" alt="微信图片_20261116133849_353_82" src="https://github.com/user-attachments/assets/f2cae24b-0e0b-402e-a22b-d7525ceb3b7a" />
+
+<img width="1702" height="1276" alt="微信图片_20261116133850_354_82" src="https://github.com/user-attachments/assets/38ee79eb-633e-46bf-acab-b593ae175e27" />
+<img width="1702" height="1276" alt="微信图片_20261116133852_356_82" src="https://github.com/user-attachments/assets/1e0c4cc1-d95c-43e9-a241-ebaa5cd78e5b" />
 
 ## 它是什么
 
